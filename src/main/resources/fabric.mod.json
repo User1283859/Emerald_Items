@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "emerald-items",
+	"version": "${version}",
+	"name": "Emerald Items",
+	"description": "Brings Emerald Armor and Tools in the Game",
+	"authors": [
+		"Morit"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/emerald-items/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.morit.emeralditems.EmeraldItems"
+		],
+		"fabric-datagen": [
+			"net.morit.emeralditems.EmeraldItemsDataGenerator"
+		],
+        "client": [
+            "net.morit.emeralditems.EmeraldItemsModClient"
+        ]
+	},
+	"mixins": [
+		"emerald-items.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.9",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
